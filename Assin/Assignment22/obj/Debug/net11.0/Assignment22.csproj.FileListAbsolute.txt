@@ -1,0 +1,16 @@
+D:\Assin\Assignment22\bin\Debug\net11.0\Assignment22.exe
+D:\Assin\Assignment22\bin\Debug\net11.0\Assignment22.deps.json
+D:\Assin\Assignment22\bin\Debug\net11.0\Assignment22.runtimeconfig.json
+D:\Assin\Assignment22\bin\Debug\net11.0\Assignment22.runtimeconfig.dev.json
+D:\Assin\Assignment22\bin\Debug\net11.0\Assignment22.dll
+D:\Assin\Assignment22\bin\Debug\net11.0\Assignment22.pdb
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.GeneratedMSBuildEditorConfig.editorconfig
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.AssemblyInfoInputs.cache
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.AssemblyInfo.cs
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.csproj.CoreCompileInputs.cache
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.dll
+D:\Assin\Assignment22\obj\Debug\net11.0\refint\Assignment22.dll
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.pdb
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignment22.genruntimeconfig.cache
+D:\Assin\Assignment22\obj\Debug\net11.0\ref\Assignment22.dll
+D:\Assin\Assignment22\obj\Debug\net11.0\Assignme.5F5696E1.Up2Date

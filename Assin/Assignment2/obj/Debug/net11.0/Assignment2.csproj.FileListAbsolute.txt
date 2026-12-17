@@ -1,0 +1,16 @@
+D:\Assin\Assignment2\bin\Debug\net11.0\Assignment2.exe
+D:\Assin\Assignment2\bin\Debug\net11.0\Assignment2.deps.json
+D:\Assin\Assignment2\bin\Debug\net11.0\Assignment2.runtimeconfig.json
+D:\Assin\Assignment2\bin\Debug\net11.0\Assignment2.runtimeconfig.dev.json
+D:\Assin\Assignment2\bin\Debug\net11.0\Assignment2.dll
+D:\Assin\Assignment2\bin\Debug\net11.0\Assignment2.pdb
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.AssemblyInfoInputs.cache
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.AssemblyInfo.cs
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.csproj.CoreCompileInputs.cache
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.dll
+D:\Assin\Assignment2\obj\Debug\net11.0\refint\Assignment2.dll
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.pdb
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignment2.genruntimeconfig.cache
+D:\Assin\Assignment2\obj\Debug\net11.0\ref\Assignment2.dll
+D:\Assin\Assignment2\obj\Debug\net11.0\Assignme.583E0B72.Up2Date
